@@ -1,0 +1,33 @@
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    line-height: 1.15;
+    border-radius: 0.3rem;
+    padding: 0.26rem 0.46rem;
+    font-size: 0.74rem;
+    font-weight: 650;
+}
+
+.status::before {
+    content: '';
+    width: 0.34rem;
+    height: 0.34rem;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.active {
+    color: #5143ac;
+    background: #edeafb;
+}
+
+.closed {
+    color: #276247;
+    background: #e6f4eb;
+}
+
+.neutral {
+    color: #455978;
+    background: #eaf0f8;
+}

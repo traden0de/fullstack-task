@@ -1,0 +1,50 @@
+.gridShell {
+    overflow: hidden;
+    border-top: 1px solid var(--border);
+    border-radius: 0 0 0.72rem 0.72rem;
+}
+
+.gridViewport {
+    position: relative;
+    height: var(--grid-viewport-height, 268px);
+}
+
+.gridState {
+    position: absolute;
+    z-index: 1;
+    inset: 42px 0 0;
+    padding: 0.8rem;
+    margin: 0;
+    background: #fff;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    gap: 0.6rem;
+    font-size: 0.88rem;
+    text-align: center;
+}
+
+.spin {
+    animation: spin 850ms linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .spin {
+        animation: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .gridViewport {
+        height: var(--grid-viewport-height, 223px);
+    }
+}

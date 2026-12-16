@@ -1,0 +1,74 @@
+.card {
+    min-width: 0;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 0.72rem;
+    box-shadow: 0 2px 6px #273c5c08;
+}
+
+.card + .card {
+    margin-top: 1rem;
+}
+
+.card > header {
+    display: flex;
+    align-items: center;
+    gap: 0.72rem;
+    padding: 0.85rem 1rem;
+}
+
+.sectionIcon {
+    flex: none;
+    width: 2.45rem;
+    height: 2.45rem;
+    display: grid;
+    place-items: center;
+    color: #564ab3;
+    background: #efedfa;
+    border-radius: 0.52rem;
+}
+
+.card > header p {
+    margin-top: 0.18rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+.count {
+    margin-left: auto;
+    align-self: flex-start;
+    font-size: 0.79rem;
+    white-space: nowrap;
+    border-radius: 0.35rem;
+    padding: 0.23rem 0.48rem;
+    background: #eff1f7;
+    color: #435471;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 470px) {
+    .card > header {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 700px) {
+    .card > header {
+        padding: 0.65rem 0.75rem;
+        flex-wrap: nowrap;
+        gap: 0.5rem;
+    }
+
+    .card > header > div {
+        min-width: 0;
+    }
+
+    .card > header p {
+        line-height: 1.35;
+    }
+
+    .sectionIcon {
+        display: none;
+    }
+}

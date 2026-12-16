@@ -1,0 +1,23 @@
+.dialog {
+    width: min(490px, calc(100vw - 1.25rem));
+    max-height: calc(100dvh - 2rem);
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    background: #fff;
+    color: var(--ink);
+    box-shadow: 0 18px 45px #18284535;
+}
+
+.dialog::backdrop {
+    background: #17233c92;
+}
+
+.dialog header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--border);
+}

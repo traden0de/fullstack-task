@@ -1,0 +1,23 @@
+.body {
+    padding: 1rem;
+}
+
+.body p {
+    line-height: 1.5;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+.body .error {
+    color: var(--danger);
+    margin-top: 0.7rem;
+    font-size: 0.85rem;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}

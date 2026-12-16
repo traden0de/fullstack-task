@@ -1,0 +1,183 @@
+.layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    min-height: 100dvh;
+}
+
+.rail {
+    background: #1c2840;
+    position: sticky;
+    top: 0;
+    height: 100dvh;
+    padding: 1.25rem 0.85rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    color: #fff;
+    padding: 0.15rem 0.3rem;
+}
+
+.brand > span {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 2.35rem;
+    height: 2.35rem;
+    border-radius: 0.6rem;
+    color: #fff;
+    background: #675ac7;
+}
+
+.brand strong {
+    font-size: 1.08rem;
+    letter-spacing: -0.025em;
+    white-space: nowrap;
+}
+
+.nav {
+    display: grid;
+    gap: 0.36rem;
+    margin-top: 2.45rem;
+}
+
+.nav a {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.7rem;
+    border-radius: 0.45rem;
+    color: #d4ddeb;
+    font-weight: 600;
+    font-size: 0.86rem;
+}
+
+.nav a:hover {
+    background: #2a3855;
+}
+
+.nav a[aria-current] {
+    color: #fff;
+    background: #403c75;
+    box-shadow: inset 3px 0 #b6aefb;
+}
+
+.nav a:focus-visible,
+.brand:focus-visible {
+    outline-color: #c3bbff;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-height: 3.65rem;
+    padding: 0.65rem clamp(1rem, 3vw, 2.6rem);
+    border-bottom: 1px solid var(--border);
+    background: #fff;
+    color: var(--muted);
+    font-size: 0.83rem;
+}
+
+.top strong {
+    color: var(--ink);
+}
+
+.divider {
+    color: #7988a1;
+}
+
+.main {
+    max-width: 1500px;
+    margin-inline: auto;
+    padding: clamp(1rem, 3vw, 2.25rem) clamp(1rem, 3vw, 2.65rem);
+}
+
+.main:focus {
+    outline: none;
+}
+
+.guide {
+    background: #fff;
+    padding: clamp(1rem, 3vw, 2rem);
+    border: 1px solid var(--border);
+    border-radius: 0.7rem;
+    max-width: 690px;
+}
+
+.guide p,
+.guide ol {
+    margin: 0.85rem 0;
+    line-height: 1.6;
+    color: var(--muted);
+}
+
+.guide li + li {
+    margin-top: 0.35rem;
+}
+
+.guide .button {
+    margin-top: 0.45rem;
+}
+
+@media (max-width: 760px) {
+    .layout {
+        display: block;
+    }
+
+    .rail {
+        position: static;
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.55rem 1rem;
+        padding: 0.65rem 0.85rem;
+    }
+
+    .nav {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0;
+    }
+
+    .nav a {
+        padding: 0.48rem;
+    }
+
+    .top {
+        min-height: 3rem;
+    }
+}
+
+@media (max-width: 700px) {
+    .top,
+    .brand {
+        display: none;
+    }
+
+    .rail {
+        padding: 0.5rem;
+    }
+
+    .nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0.25rem;
+    }
+
+    .nav a {
+        font-size: 0.79rem;
+        padding: 0.65rem 0.4rem;
+    }
+
+    .nav a svg {
+        display: none;
+    }
+
+    .main {
+        padding: 0.95rem 0.75rem;
+    }
+}
